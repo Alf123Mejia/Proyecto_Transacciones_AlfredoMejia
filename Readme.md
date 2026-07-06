@@ -13,7 +13,7 @@ El esquema final de datos fue definido para asegurar consistencia absoluta:
 - `status`: Normalizado a SUCCESS, FAILED o PENDING.
 - `source`: Origen del registro.
 
-Aprovechando mi perfil orientado al frontend y la experiencia multimedia, decidí no limitarme a una simple salida por consola. Implementé una interfaz visual interactiva utilizando `Streamlit` y `Plotly` para exponer las métricas y permitir la exploración mediante filtros dinámicos y gráficos en tiempo real.
+Aprovechando mi perfil orientado al frontend, decidí no limitarme a una simple salida por consola. Implementé una interfaz visual interactiva utilizando `Streamlit` y `Plotly` para exponer las métricas y permitir la exploración mediante filtros dinámicos y gráficos en tiempo real.
 
 ## 2. Reglas de Validación y Descarte
 - **Rechazo Total:** Cualquier registro sin identificador (`id`) o cuyo monto (`amount`) no pueda convertirse matemáticamente a un número, es descartado por completo.
