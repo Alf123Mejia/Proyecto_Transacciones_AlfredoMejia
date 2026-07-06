@@ -1,0 +1,7 @@
+{
+  "status_mapping": {
+    "SUCCESS": ["completed", "OK", "success", "aprobado"],
+    "FAILED": ["error", "fail", "rechazado", "denied"],
+    "PENDING": ["waiting", "hold", "pendiente"]
+  }
+}
